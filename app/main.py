@@ -103,5 +103,6 @@ app = Litestar(
     cors_config=cors_config,
     logging_config=logging_config,
     static_files_config=static_files_config,
-    debug=True
+    debug=True,
+    path='/s'
 )
